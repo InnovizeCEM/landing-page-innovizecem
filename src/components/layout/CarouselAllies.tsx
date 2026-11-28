@@ -27,7 +27,7 @@ const CarouselAllies = () => {
       }}
       className="w-full py-4"
       >
-        {dataimage.map((data: bussinelogo, index: any ) => (
+        {dataimage.map((data: bussinelogo, index: number) => (
           <SwiperSlide key={index}className=' flex! justify-center! items-center!'>         
             <Link href={data.url}>
               <Image className="w-[170px] h-[150px] object-contain" src={data.image} alt={data.name} width={110} height={100} priority/>
